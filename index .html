@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Club Registration</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* General Body Styling */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #6a11cb, #2575fc); /* Gradient background for a modern look */
+            padding: 20px;
+            color: white; /* White text for contrast */
+            display: flex;
+            justify-content: center; /* Center content horizontally */
+            align-items: center; /* Center content vertically */
+            min-height: 100vh; /* Full viewport height */
+            margin: 0; /* Remove default body margin */
+        }
+
+        /* Container for the form */
+        .container {
+            max-width: 550px;
+            width: 100%; /* Responsive width */
+            background: rgba(255,255,255,0.1); /* Semi-transparent white background */
+            padding: 40px;
+            border-radius: 15px; /* Rounded corners */
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.4); /* Soft shadow */
+            backdrop-filter: blur(10px); /* Frosted glass effect */
+            animation: fadeIn 1s ease-in-out; /* Fade-in animation */
+            box-sizing: border-box; /* Include padding in width */
+        }
+
+        /* Heading Style */
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            animation: slideDown 0.5s ease-in-out; /* Slide-down animation */
+            font-weight: 600; /* Bolder font */
+        }
+
+        /* Logo Styling */
+        .logo-container {
+            text-align: center; /* Center the image */
+            margin-bottom: 20px; /* Space below the logo */
+        }
+
+        .logo-container img {
+            max-width: 150px; /* Limit logo width for better appearance */
+            height: auto; /* Maintain aspect ratio */
+            border-radius: 10px; /* Slightly rounded corners for the logo */
+            box-shadow: 0 0 10px rgba(0,0,0,0.2); /* Subtle shadow for the logo */
+        }
+
+        /* Label Style */
+        label {
+            font-weight: 600; /* Bolder labels */
+            display: block; /* Each label on its own line */
+            margin-top: 15px; /* Space above labels */
+            margin-bottom: 5px; /* Space below labels */
+        }
+
+        /* Input and Select Field Styles */
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            outline: none; /* Remove outline on focus */
+            background: rgba(255,255,255,0.2); /* Semi-transparent input fields */
+            color: white; /* White text in inputs */
+            transition: background 0.3s ease; /* Smooth transition on hover/focus */
+            box-sizing: border-box; /* Include padding in width */
+        }
+
+        /* Placeholder text color */
+        input::placeholder {
+            color: rgba(255,255,255,0.7); /* Lighter placeholder text */
+        }
+        /* Options in select for WebKit browsers */
+        select option {
+            background-color: #2575fc; /* Darker background for options */
+            color: white;
+        }
+
+        /* Input and Select focus style */
+        input:focus, select:focus {
+            background: rgba(255,255,255,0.4); /* More transparent on focus */
+        }
+
+        /* Button Style */
+        button {
+            width: 100%;
+            background-color: #ff7eb3; /* Pink button */
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease; /* Smooth transitions */
+            margin-top: 25px; /* Space above button */
+        }
+
+        /* Button Hover Effect */
+        button:hover {
+            background-color: #ff4d97; /* Darker pink on hover */
+            transform: scale(1.02); /* Slightly larger on hover */
+        }
+
+        /* Keyframe Animations */
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+        @keyframes slideDown {
+            from {transform: translateY(-20px); opacity: 0;}
+            to {transform: translateY(0); opacity: 1;}
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="logo-container">
+        <!-- Inserted the logo here -->
+        <img src="https://tse3.mm.bing.net/th/id/OIP.e8LNCSjOgVypYWWfSnrbXQHaEK?cb=thfc1&w=830&h=467&rs=1&pid=ImgDetMain&o=7&rm=3" alt="T. John Group of Institute of Technology">
+    </div>
+    <h2>College Club Registration</h2>
+    <form id="registrationForm">
+        <label for="full_name">Full Name</label>
+        <input type="text" id="full_name" name="full_name" placeholder="John Doe" autocomplete="name" required>
+
+        <label for="college_email">College Email</label>
+        <input type="email" id="college_email" name="college_email" placeholder="johndoe@college.edu" autocomplete="email" required>
+
+        <label for="roll_number">Roll Number</label>
+        <input type="text" id="roll_number" name="roll_number" placeholder="12345" required>
+
+        <label for="year_of_study">Year of Study</label>
+        <select id="year_of_study" name="year_of_study" required>
+            <option value="">Select Year of Study</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+        </select>
+
+        <label for="department">Department</label>
+<select id="department" name="department" required>
+    <option value="">Select Department</option>
+    <option value="DSE">DSE</option>
+    <option value="AIML">AIML</option>
+    <option value="ECE">ECE</option>
+    <option value="IOT">IOT</option>
+    <option value="ISC">ISC</option>
+    <option value="CSE">CSE</option>
+</select>
+
+        <label for="usn">USN</label>
+        <input type="text" id="usn" name="usn" placeholder="1AY18CS001" required>
+
+        <label for="whatsapp_number">WhatsApp Number</label>
+        <input type="text" id="whatsapp_number" name="whatsapp_number" placeholder="+91 9876543210" autocomplete="tel" required>
+
+        <label for="clubSelect">Select Club</label>
+        <select id="clubSelect" name="club" required>
+            <option value="">Loading Clubs...</option>
+        </select>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const form = document.getElementById("registrationForm");
+
+    // Check if already registered
+    if (localStorage.getItem("registeredUSN")) {
+        form.style.display = "none";
+        document.body.insertAdjacentHTML("beforeend", 
+            `<h3>You have already registered with USN: ${localStorage.getItem("registeredUSN")}</h3>`);
+    }
+
+    form.addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        const usn = document.getElementById("usn").value.trim().toUpperCase();
+
+        // Block if already registered
+        if (localStorage.getItem("registeredUSN") === usn) {
+            alert("You have already registered.");
+            return;
+        }
+
+        // Simulate successful registration
+        localStorage.setItem("registeredUSN", usn);
+        alert("Registration successful! You cannot register again.");
+        location.reload();
+    });
+});
+</script>
+
+<script>
+    // IMPORTANT: You MUST REPLACE this placeholder URL with the actual Web App URL
+    // you get after deploying your Google Apps Script. This is UNIQUE to your deployment!
+    // Example: const scriptURL = "https://script.google.com/macros/s/AKfycbwt2tCpLfNvUNbRY8B77T1NDbjJU4LvxN2u0ij7o9r2Hqu9E0RqcHU7TA0qtxr0j-w/exec";
+    const scriptURL = "https://script.google.com/macros/s/AKfycbxbWzh5OUmsE574CKWPvR3OVlAtjPk799GyD-R1_6oHTGV_zRh5Vn0xhIJAQUY55X9kIA/exec"; 
+
+    console.log("Apps Script URL configured:", scriptURL);
+
+    // Helper function for fetching with retry and exponential backoff
+    async function fetchWithRetry(url, options = {}, retries = 3, delay = 1000) {
+        for (let i = 0; i < retries; i++) {
+            try {
+                const response = await fetch(url, options);
+                if (!response.ok) {
+                    const errorBody = await response.text();
+                    console.error(`HTTP error during fetch: Status ${response.status}, Text: ${errorBody}`);
+                    throw new Error(`HTTP error! status: ${response.status} - ${response.statusText}`);
+                }
+                return response;
+            } catch (error) {
+                if (i < retries - 1) {
+                    console.warn(`Fetch attempt ${i + 1} failed for ${url}. Retrying in ${delay / 1000}s...`, error.message);
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                    delay *= 2; 
+                } else {
+                    throw error;
+                }
+            }
+        }
+    }
+
+    // Function to load clubs dynamically from Google Sheet via Apps Script
+    window.loadClubs = async function() { 
+        const select = document.getElementById("clubSelect");
+        select.innerHTML = '<option value="">Loading Clubs...</option>'; 
+        select.disabled = true; 
+
+        try {
+            const res = await fetchWithRetry(scriptURL);
+            const data = await res.json(); 
+            
+            if (data && data.error) {
+                console.error("Apps Script reported an error:", data.error);
+                select.innerHTML = `<option value="">Error: ${data.error}</option>`;
+                select.disabled = true;
+                return; 
+            }
+
+            select.innerHTML = '<option value="">-- Select Club --</option>'; 
+            data.forEach(club => {
+                const seatsLeft = club.total - club.filled;
+                const option = document.createElement("option");
+                option.value = club.name;
+                option.textContent = `${club.name} (${seatsLeft} seats left)`;
+                if (seatsLeft <= 0) {
+                    option.disabled = true; 
+                    option.textContent += ' (FULL)'; 
+                }
+                select.appendChild(option);
+            });
+            select.disabled = false; 
+        } catch (err) {
+            console.error("Error fetching club data:", err);
+            select.innerHTML = '<option value="">Error loading clubs. Check console.</option>';
+            select.disabled = true; 
+            console.error("🚨 Critical: Failed to load club data. This often means your Google Apps Script is not deployed correctly, not public ('Anyone' access), or your Google Sheet names/structure are incorrect. Please verify all setup steps.");
+        }
+    };
+
+    document.addEventListener('DOMContentLoaded', window.loadClubs);
+
+    document.getElementById("registrationForm").addEventListener("submit", async e => {
+        e.preventDefault(); 
+        const formData = new FormData(e.target); 
+
+        const button = e.target.querySelector('button');
+        button.textContent = "Registering..."; 
+        button.disabled = true; 
+
+        try {
+            const res = await fetchWithRetry(scriptURL, { method: "POST", body: formData });
+            const responseText = await res.text(); 
+
+            if (responseText === "SUCCESS") {
+                console.log("✅ Registration Successful!");
+                window.loadClubs(); 
+                e.target.reset(); 
+            } else if (responseText === "FULL") {
+                console.warn("❌ Club is full:", responseText);
+                console.warn("Sorry! This club is already full. Please select another club.");
+                window.loadClubs(); 
+            } else if (responseText.startsWith("ERROR:") || responseText.startsWith("SERVER_ERROR:")) {
+                console.error("🚨 Server-side error during registration:", responseText);
+                alert(`Registration failed. Server message: ${responseText}`);
+            } else {
+                console.error("🚨 Unexpected response during registration:", responseText);
+                alert("🚨 Error: An unexpected issue occurred during registration. Please try again later.");
+            }
+        } catch (err) {
+            console.error("Form submission network error:", err);
+            alert("An unexpected network error occurred during registration. Please check your internet connection.");
+        } finally {
+            button.textContent = "Register";
+            button.disabled = false;
+        }
+    });
+</script>
+
+</body>
+</html>
+<script>
+    
